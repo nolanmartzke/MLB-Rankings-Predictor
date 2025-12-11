@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "scripts": {
+    "dev": "concurrently \"python main.py\" \"uvicorn api:app --reload --host 127.0.0.1 --port 8000\" \"npm start --prefix baseball-frontend\""
+  }
+}
